@@ -34,14 +34,14 @@ echo "<b>burat</b>";
         // $jennifer = 18;
         // echo $jennifer;
 
-        $a = (unset)"Betlog";
-        $b = (unset)157;
-        $c = (unset)15.7;
-        $d = (unset)true;
-        $e = (unset)[1,2,3];
-        $f = (unset)null;
-        $g = (unset)new stdClass();
-        $h = (unset)fopen("php_practice.php", "r");
+        // $a = "Betlog";
+        // $b = 157;
+        // $c = 15.7;
+        // $d = true;
+        // $e = [1,2,3];
+        // $f = null;
+        // $g = new stdClass();
+        // $h = fopen("php_practice.php", "r");
         
         // echo "<br>";
         // var_dump($a);
@@ -100,6 +100,76 @@ echo "<b>burat</b>";
         // echo PHP_FLOAT_MAX;
         // echo is_float(1);
         // echo is_numeric(1);
+
+
+        //php constants
+        // $number = "ad";
+        // define("GREETING", "GALIT SA BISAYA");
+
+        // // echo GREETING;
+
+        // function test(){
+        //     echo GREETING;
+        // }
+
+        // test();
+
+        // unset(GREETING);
+        // echo $number;
+
+        // ASSIGNMENT OPERATORS
+        // $x = 1;
+        // $x += 25;
+        // echo $x."<br>";
+        // $x -= 25;
+        // echo $x."<br>";
+        // $x *= 25;
+        // echo $x."<br>";
+        // $x /= 25;
+        // echo $x."<br>";
+
+        //SPACESHIP NGENGGGGG
+        // echo 5 <=> 6, "<br>";
+        // echo 6 <=> 6, "<br>";
+        // echo 7 <=> 6, "<br>";
+
+        // $x = 1;
+        // echo $x++, "<br>";
+        // echo ++$x, "<br>";
+
+        // var_dump( true xor true );
+        // var_dump( true xor false );
+
+            // $x = false ? 100 : 0;
+            // echo $x;
+
+            // $y = 100 ?? 200;
+            // echo $y;
+
+        // if(9 =="10")
+        //     echo("burat");
+        // else
+        //     echo("tite");
+
+        // $students = array (
+        //     array("name" => "mark", "age" => 28, "gender" => "male"),
+        //     array("name" => "dogie", "age" => 23, "gender" => "male"),
+        //     array("name" => "setsuna ignacio", "age" => 58, "gender" => "bakla"),
+        //     array("name" => "saber", "age" => 1000000, "gender" => "robot"),
+        //     array("name" => "pakito", "age" => 28, "gender" => "male"),
+        // );
+        // foreach($students as $student){
+        //     foreach($student as $key => $value){
+        //         echo $key ." = ".$value ."<br>";
+        //     }
+        //     echo "<hr>";
+        // }
+
+        // $x = 5;
+        // function test($num = 0){
+        //     echo $num + $num;
+        // };
+        // test($x);
     ?>
 </body>
 </html>
