@@ -8,7 +8,7 @@
 <body>
     <?php 
         if(isset($_REQUEST['btnSubmit'])){
-            echo 'Welcome! '. $_REQUEST['username']. ' your password is'. $_REQUEST['password']; 
+            echo 'Welcome! '. $_REQUEST['username']. ' your password is'. $_REQUEST['password']. $_REQUEST['gender'] ; 
         }
     
     ?>
